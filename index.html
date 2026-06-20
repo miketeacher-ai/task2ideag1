@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS Academic Writing Task 2 — Band 7 Study Notes | LBEnglishCo</title>
+<style>
+  :root{
+    --navy:#143a5a; --blue:#2563eb; --green:#16a34a; --amber:#f59e0b;
+    --pink:#db2777; --purple:#7c3aed; --slate:#64748b;
+    --ink:#1f2933; --muted:#5b6b7b; --line:#e2e8f0; --bg:#f7f9fc;
+    --amberbg:#fff7e6; --amberbd:#f3c969; --greenbg:#eafaf0; --redbg:#fdecec;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;font-size:16px}
+  .wrap{max-width:940px;margin:0 auto;padding:0 18px 80px}
+  header.top{background:linear-gradient(135deg,#143a5a,#1e5a8a);color:#fff;
+    padding:32px 18px 26px;text-align:center}
+  header.top .brand{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+    opacity:.85;font-weight:600}
+  header.top h1{margin:.3em 0 .2em;font-size:1.6rem;line-height:1.25}
+  header.top .sub{opacity:.92;font-size:.95rem}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+  .meta span{background:rgba(255,255,255,.15);padding:4px 11px;border-radius:20px;
+    font-size:.78rem;font-weight:600}
+  section{background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:22px 24px;margin:22px 0;box-shadow:0 1px 3px rgba(20,58,90,.05)}
+  h2{color:var(--navy);font-size:1.3rem;margin:.1em 0 .6em;
+    border-bottom:3px solid var(--amber);padding-bottom:8px;display:inline-block}
+  h3{color:var(--blue);font-size:1.08rem;margin:1.2em 0 .35em}
+  h4{color:var(--navy);font-size:.98rem;margin:1em 0 .3em}
+  .num{display:inline-flex;align-items:center;justify-content:center;
+    width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;
+    font-size:.85rem;font-weight:700;margin-right:9px;flex:none}
+  .secttl{display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+  p{margin:.5em 0}
+  ul,ol{margin:.4em 0 .7em;padding-left:1.3em}
+  li{margin:.3em 0}
+  table{border-collapse:collapse;width:100%;margin:.8em 0;font-size:.91rem}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#eef3f9;color:var(--navy);font-weight:700}
+  tr:nth-child(even) td{background:#fafcff}
+  .callout{border-radius:10px;padding:14px 16px;margin:14px 0;font-size:.93rem}
+  .l1{background:var(--amberbg);border:1px solid var(--amberbd)}
+  .l1 b{color:#a9700a}
+  .tip{background:#eef6ff;border:1px solid #b9d6f5}
+  .good{background:var(--greenbg);border:1px solid #9ad9b4}
+  .bad{background:var(--redbg);border:1px solid #f3b4b4}
+  .warn{background:#fff4f4;border:1px solid #f0bcbc}
+  button.reveal{background:var(--navy);color:#fff;border:none;border-radius:8px;
+    padding:9px 16px;font-size:.9rem;font-weight:600;cursor:pointer;margin:6px 0}
+  button.reveal:hover{background:#1e5a8a}
+  .hidden{display:none}
+  .answerbox{border-left:4px solid var(--green);background:#f3fbf6;
+    padding:12px 16px;border-radius:0 8px 8px 0;margin-top:10px}
+  .modelbox{border-left:4px solid var(--blue);background:#f3f8ff;
+    padding:14px 18px;border-radius:0 8px 8px 0;margin-top:10px}
+  .qbox{border-left:4px solid var(--amber);background:#fffaf0;
+    padding:10px 14px;border-radius:0 8px 8px 0;margin:8px 0;font-style:italic}
+  .anno{font-size:.86rem;color:var(--muted);font-style:italic}
+  mark.tg{background:#d7ecff;padding:0 2px;border-radius:3px}
+  mark.ov{background:#ffe7b3;padding:0 2px;border-radius:3px}
+  mark.lx{background:#d8f6e2;padding:0 2px;border-radius:3px}
+  .obj{background:#eef6ff;border:1px solid #b9d6f5;border-radius:10px;padding:6px 16px}
+  .chk{list-style:none;padding-left:0}
+  .chk li{display:flex;gap:9px;align-items:flex-start;padding:6px 0;
+    border-bottom:1px dashed var(--line)}
+  .chk input{margin-top:5px;transform:scale(1.2);flex:none}
+  .toc{columns:2;font-size:.88rem}
+  @media(max-width:640px){.toc{columns:1}}
+  .toc a{color:var(--blue);text-decoration:none;display:block;padding:2px 0}
+  .toc a:hover{text-decoration:underline}
+  .pill{display:inline-block;background:#eef3f9;border:1px solid var(--line);
+    border-radius:16px;padding:3px 11px;font-size:.82rem;margin:3px 3px 0 0;color:var(--navy)}
+  .frame{background:#f7faff;border:1px dashed #9bbbe8;border-radius:8px;
+    padding:10px 14px;margin:8px 0;font-size:.92rem}
+  .frame b{color:var(--blue)}
+  code.k{background:#eef3f9;padding:1px 6px;border-radius:4px;font-size:.9em}
+  .vcount{font-size:.8rem;color:var(--muted);font-weight:600}
+  footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:30px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid2{grid-template-columns:1fr}}
+  @media print{button.reveal{display:none}.hidden{display:block!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">LBEnglishCo · Denizli</div>
+  <h1>IELTS Academic Writing Task 2 — The Band 7 Study Notes</h1>
+  <div class="sub">A complete student reference: scoring · question types · templates · 180+ vocabulary · idea generation</div>
+  <div class="meta">
+    <span>Skill: Writing Task 2</span><span>Target: Band 7</span>
+    <span>Time: 40 min</span><span>Words: 250+ (aim 280-320)</span>
+  </div>
+</header>
+
+<div class="wrap">
+
+<section>
+  <div class="secttl"><h2>How to use these notes</h2></div>
+  <p>This is a <b>reference library</b>, not a one-sitting read. Trying to absorb it all at once
+  will overload you and nothing will stick. Instead, work through <b>one section per study day</b>,
+  then come back and test yourself from memory a few days later. Retrieval beats re-reading.</p>
+  <div class="callout tip"><b>Suggested 2-week path:</b> Day 1 scoring · Day 2-3 question types
+  + templates · Day 4 idea generation · Day 5-7 vocabulary (one group/day) · Day 8 pitfalls ·
+  Day 9 study the model · Day 10+ write one essay every 2-3 days and self-check. Sustainable
+  beats intensive.</p>
+  <div class="toc">
+    <a href="#score">1. What Band 7 means (the 4 criteria)</a>
+    <a href="#structure">2. The universal Band 7 structure</a>
+    <a href="#types">3. The 5 question types + example questions</a>
+    <a href="#templates">4. Templates &amp; sentence frames</a>
+    <a href="#ideas">5. The idea-generation engine</a>
+    <a href="#vocab">6. Vocabulary bank (180+ items)</a>
+    <a href="#careful">7. Where students must be careful</a>
+    <a href="#l1">8. Turkish L1 danger zone</a>
+    <a href="#model">9. Annotated Band 7 model essay</a>
+    <a href="#checklist">10. Band 7 self-check &amp; practice plan</a>
+  </div>
+</section>
+
+<!-- 1 SCORING -->
+<section id="score">
+  <div class="secttl"><span class="num">1</span><h2>What Band 7 actually means</h2></div>
+  <p>Your essay is marked on <b>four equal criteria</b>. You need roughly Band 7 in <i>each</i> —
+  one weak area drags the whole score down. Learn what each criterion is really testing.</p>
+  <table>
+    <tr><th>Criterion (25% each)</th><th>Band 7 descriptor (simplified)</th><th>What you must DO</th></tr>
+    <tr><td><b>Task Response (TR)</b></td>
+      <td>Addresses <b>all parts</b> of the task; presents a <b>clear position throughout</b>; ideas extended &amp; supported.</td>
+      <td>Answer the exact question; keep one clear position; develop each idea with reason + example.</td></tr>
+    <tr><td><b>Coherence &amp; Cohesion (CC)</b></td>
+      <td>Logically organised; clear progression; <b>range</b> of linkers used appropriately; clear paragraphing.</td>
+      <td>One idea per paragraph; topic sentences; varied linkers (not over-used).</td></tr>
+    <tr><td><b>Lexical Resource (LR)</b></td>
+      <td>Enough range for <b>flexibility and precision</b>; some less common words; occasional error.</td>
+      <td>Use topic-specific vocabulary &amp; collocations; paraphrase; a few "uncommon" words used correctly.</td></tr>
+    <tr><td><b>Grammatical Range &amp; Accuracy (GRA)</b></td>
+      <td>Variety of <b>complex structures</b>; <b>frequent error-free sentences</b>; good control.</td>
+      <td>Mix simple + complex sentences; aim for most sentences error-free.</td></tr>
+  </table>
+  <div class="callout good"><b>The Band 7 headline:</b> a <b>clear, consistent position</b> +
+  <b>fully developed ideas</b> + <b>frequent error-free sentences</b>. Notice it is <i>not</i>
+  "rare/sophisticated vocabulary" — accuracy and development matter more than fancy words.</div>
+  <div class="callout warn"><b>The most common reason good English still scores 6.5:</b> ideas are
+  <i>mentioned but not developed</i>, or the position drifts. Depth and consistency are what
+  unlock the 7.</div>
+</section>
+
+<!-- 2 STRUCTURE -->
+<section id="structure">
+  <div class="secttl"><span class="num">2</span><h2>The universal Band 7 structure (4 paragraphs)</h2></div>
+  <p>Almost every Task 2 essay fits this skeleton. Memorise it so the exam feels automatic, then
+  adapt the body to the question type (Section 3).</p>
+  <table>
+    <tr><th>Paragraph</th><th>Job</th><th>Sentences</th></tr>
+    <tr><td><b>1. Introduction</b> (40-55 words)</td>
+      <td>Paraphrase the topic + state your position/what the essay will do.</td>
+      <td>① Background (paraphrase) ② Thesis (your answer) ③ optional outline sentence.</td></tr>
+    <tr><td><b>2. Body 1</b> (90-110 words)</td>
+      <td>First main idea, fully developed.</td>
+      <td>① Topic sentence ② Explain (why) ③ Example ④ Link back to the question.</td></tr>
+    <tr><td><b>3. Body 2</b> (90-110 words)</td>
+      <td>Second main idea / the other view / counter-argument.</td>
+      <td>Same 4-step shape: Topic - Explain - Example - Link.</td></tr>
+    <tr><td><b>4. Conclusion</b> (35-45 words)</td>
+      <td>Restate your position + summarise the two main ideas. No new ideas.</td>
+      <td>① "In conclusion," + restated thesis ② summary of body points.</td></tr>
+  </table>
+  <h3>The body-paragraph engine: T-E-E-L</h3>
+  <p>Every body paragraph follows the same four moves. This is how you turn a thin Band 6
+  paragraph into a developed Band 7 one.</p>
+  <div class="frame">
+    <b>T</b> opic sentence &mdash; one clear main idea.<br>
+    <b>E</b> xplain &mdash; <i>why</i> is it true? (the reasoning chain &mdash; this is where Band 6 stops too early)<br>
+    <b>E</b> xample &mdash; a specific instance (real or plausible; "For instance, in many countries...")<br>
+    <b>L</b> ink &mdash; connect back to the exact wording of the question.
+  </div>
+  <div class="callout tip"><b>Time plan (40 min):</b> 5 min plan &middot; 32 min write &middot;
+  3 min check. Plan first &mdash; an essay with two strong, pre-chosen ideas always beats one you
+  invent as you write.</div>
+</section>
+
+<!-- 3 QUESTION TYPES -->
+<section id="types">
+  <div class="secttl"><span class="num">3</span><h2>The 5 question types + example questions</h2></div>
+  <p>The wording of the question tells you exactly what the body must do. Misreading the type is
+  the fastest way to lose Task Response marks. Here is each type, what it demands, and two
+  original example questions.</p>
+
+  <h3>Type 1 &mdash; Opinion ("To what extent do you agree or disagree?")</h3>
+  <p><b>Demand:</b> Take <b>one clear side</b> and defend it. A clear position must run through the
+  whole essay. (You may fully agree, fully disagree, or partly &mdash; but be consistent.)</p>
+  <div class="qbox">"Some people believe that universities should mainly prepare students for
+  employment, while others think their purpose is to pursue knowledge for its own sake. To what
+  extent do you agree or disagree?"</div>
+  <div class="qbox">"Governments should spend money on public services such as health and education
+  rather than on the arts, such as music and theatre. To what extent do you agree or disagree?"</div>
+  <p class="anno">Body 1 = strongest argument for your side. Body 2 = a second argument, OR
+  acknowledge the other side then refute it (concession-refutation).</p>
+
+  <h3>Type 2 &mdash; Discussion ("Discuss both views and give your own opinion")</h3>
+  <p><b>Demand:</b> Present <b>both</b> views fairly <b>and</b> give <b>your own opinion</b>.
+  Forgetting your opinion is the classic Band 6 trap here.</p>
+  <div class="qbox">"Some people think children learn best through play, while others believe formal
+  instruction is more effective. Discuss both views and give your own opinion."</div>
+  <div class="qbox">"Some believe printed books will eventually disappear, while others argue they
+  will always remain. Discuss both views and give your own opinion."</div>
+  <p class="anno">Body 1 = view A. Body 2 = view B. Make your opinion clear in the intro AND
+  conclusion (and ideally lean toward one view in a body paragraph).</p>
+
+  <h3>Type 3 &mdash; Problem / Cause &amp; Solution</h3>
+  <p><b>Demand:</b> Identify <b>causes/problems</b> in one paragraph and matching
+  <b>solutions/effects</b> in the next. Solutions must answer the problems you named.</p>
+  <div class="qbox">"In many cities, traffic congestion is becoming increasingly serious. What are
+  the main causes of this problem, and what measures could be taken to solve it?"</div>
+  <div class="qbox">"Growing numbers of young people are leaving rural areas to live in cities. Why
+  is this happening, and what problems can it cause?"</div>
+  <p class="anno">Develop FEWER points fully: two well-explained causes beat four listed ones.
+  Match each solution to a cause.</p>
+
+  <h3>Type 4 &mdash; Advantages &amp; Disadvantages</h3>
+  <p><b>Demand:</b> Usually "<b>Do the advantages outweigh the disadvantages?</b>" &mdash; which
+  means you must give a <b>verdict</b>, not just list both sides.</p>
+  <div class="qbox">"More and more people are working from home rather than in a traditional office.
+  Do the advantages of this development outweigh the disadvantages?"</div>
+  <div class="qbox">"Many students now study online instead of attending a physical institution. Do
+  the advantages outweigh the disadvantages?"</div>
+  <p class="anno">If it says "outweigh", state in the intro which side wins, and prove it. If it
+  just says "discuss the advantages and disadvantages", a balanced essay is fine.</p>
+
+  <h3>Type 5 &mdash; Direct / Two-part Question</h3>
+  <p><b>Demand:</b> Answer <b>both</b> questions asked. Each question = one body paragraph.</p>
+  <div class="qbox">"Many people today find it difficult to maintain a healthy lifestyle. Why is
+  this the case, and what can be done to address it?"</div>
+  <div class="qbox">"These days, people increasingly buy products made in other countries. Why is
+  this happening? Is it a positive or a negative development?"</div>
+  <p class="anno">Underline the two questions in the prompt before you plan. Each gets its own
+  developed paragraph.</p>
+
+  <div class="callout warn"><b>Golden rule for all five:</b> the question's last sentence is your
+  instruction. Read it twice. Writing a memorised essay that ignores the exact wording is the #1
+  cause of a capped Task Response score.</div>
+</section>
+
+<!-- 4 TEMPLATES -->
+<section id="templates">
+  <div class="secttl"><span class="num">4</span><h2>Templates &amp; sentence frames</h2></div>
+  <p>Use these as <b>flexible frames</b>, not fixed phrases to copy. Examiners penalise obviously
+  memorised "filler". Change the wording to fit the topic.</p>
+
+  <h3>Introduction (works for any type)</h3>
+  <div class="frame">
+    <b>Background:</b> "It is often argued / In recent years, [paraphrase the topic] ..."<br>
+    <b>Thesis (opinion):</b> "This essay will argue that [your position], primarily because ..."<br>
+    <b>Thesis (discussion):</b> "While there are arguments on both sides, this essay will contend
+    that [the view you favour]."<br>
+    <b>Thesis (problem/solution):</b> "This essay will examine the main causes of [problem] and
+    suggest possible solutions."
+  </div>
+
+  <h3>Body paragraph (T-E-E-L frame)</h3>
+  <div class="frame">
+    <b>Topic:</b> "One key reason / The principal advantage is that ..."<br>
+    <b>Explain:</b> "This is because ... , which means that ..."<br>
+    <b>Example:</b> "For instance, ... / A clear example of this can be seen in ..."<br>
+    <b>Link:</b> "Consequently, this strongly supports the view that ..."
+  </div>
+
+  <h3>Concession-refutation (powerful for opinion essays)</h3>
+  <div class="frame">
+    "Admittedly, [opposing point]. <b>However</b>, this argument is unconvincing because ...,
+    and therefore [your position] remains more persuasive."
+  </div>
+
+  <h3>Conclusion</h3>
+  <div class="frame">
+    "In conclusion, although [brief nod to other side], [restate your position]. [One-sentence
+    summary of your two main reasons]."
+  </div>
+  <div class="callout l1"><b>Turkish L1 alert:</b> avoid heavy translated openers like
+  "In addition to this situation, ..." (a direct calque). Use a single clean linker:
+  "<b>Furthermore,</b>" or "<b>Moreover,</b>".</div>
+</section>
+
+<!-- 5 IDEA GENERATION -->
+<section id="ideas">
+  <div class="secttl"><span class="num">5</span><h2>The idea-generation engine (for any topic)</h2></div>
+  <p>The real fear is: "What if I get a topic I know nothing about?" You don't need facts &mdash;
+  you need <b>angles</b>. Run an unfamiliar prompt through these lenses and ideas appear. Pick the
+  two strongest and develop them.</p>
+
+  <h3>Lens 1 &mdash; STEEP (five angles on any issue)</h3>
+  <table>
+    <tr><th>Lens</th><th>Ask yourself</th></tr>
+    <tr><td><b>S</b>ocial</td><td>How does it affect people, families, communities, relationships, health?</td></tr>
+    <tr><td><b>T</b>echnological</td><td>How does technology cause or solve it?</td></tr>
+    <tr><td><b>E</b>conomic</td><td>Cost, jobs, money, growth, who pays, who profits?</td></tr>
+    <tr><td><b>E</b>nvironmental</td><td>Effect on nature, resources, sustainability?</td></tr>
+    <tr><td><b>P</b>olitical</td><td>Role of government, laws, rights, regulation?</td></tr>
+  </table>
+
+  <h3>Lens 2 &mdash; Stakeholders</h3>
+  <p>Ask "who is affected, and how?" &mdash; the <span class="pill">individual</span>
+  <span class="pill">family</span> <span class="pill">community</span>
+  <span class="pill">business/employers</span> <span class="pill">government</span>
+  <span class="pill">future generations</span>. Each gives a ready-made point.</p>
+
+  <h3>Lens 3 &mdash; Time &amp; Scale</h3>
+  <p><b>Time:</b> short-term vs long-term consequences. <b>Scale:</b> effect on the individual vs
+  the whole of society. A point that is good short-term but bad long-term is instant essay gold.</p>
+
+  <h3>Lens 4 &mdash; The "5 Whys" depth drill (turns a thin idea into a Band 7 one)</h3>
+  <div class="frame">
+    Idea: "Working from home is good." <b>Why?</b> Saves commuting time. <b>Why does that matter?</b>
+    More time for family/rest. <b>Why does that matter?</b> Lower stress and better wellbeing.
+    <b>So what?</b> A healthier, more productive workforce. &rarr; Now you have a full T-E-E-L chain.
+  </div>
+
+  <h3>Worked example &mdash; an uncommon prompt</h3>
+  <div class="qbox">"Some governments spend large sums of money on space exploration. Is this a
+  justified use of public money?"</div>
+  <button class="reveal" onclick="tog('idea1')">Show how the lenses generate ideas</button>
+  <div id="idea1" class="hidden"><div class="answerbox">
+    <ul>
+      <li><b>Economic (for):</b> space research creates high-skilled jobs and spin-off technologies
+      (GPS, weather satellites, medical imaging).</li>
+      <li><b>Social (against):</b> the same money could fund hospitals and schools that help people
+      more directly &mdash; an opportunity-cost argument.</li>
+      <li><b>Technological (for):</b> drives innovation that the private sector would not risk
+      funding alone.</li>
+      <li><b>Long-term/future generations (for):</b> resource scarcity and climate risk make
+      understanding space a long-term insurance policy.</li>
+    </ul>
+    Pick the two strongest (e.g. spin-off technology benefits vs opportunity cost), and develop
+    each with T-E-E-L. You never needed specialist knowledge &mdash; just angles.
+  </div></div>
+
+  <div class="callout tip"><b>Practice habit:</b> take any random prompt and spend 4 minutes just
+  generating angles with STEEP + stakeholders. Do this 3x a week. Idea-generation is a trainable
+  skill, and it removes exam panic.</div>
+</section>
+
+<!-- 6 VOCABULARY -->
+<section id="vocab">
+  <div class="secttl"><span class="num">6</span><h2>Vocabulary bank <span class="vcount">(180+ items)</span></h2></div>
+  <p>Learn these in <b>small groups</b> (one group per study day) and use them in your own
+  sentences &mdash; passive recognition is not enough. The <b>function words</b> (A-K) work in any
+  essay; the <b>topic words</b> (P-U) target the common themes.</p>
+
+  <h3>A. Stating your opinion / position</h3>
+  <p>In my view &middot; From my perspective &middot; I would argue that &middot; It seems to me
+  that &middot; I am firmly convinced that &middot; I am inclined to believe that &middot; To my
+  mind &middot; There is no doubt that &middot; I would contend that &middot; In my estimation</p>
+
+  <h3>B. Presenting others' views</h3>
+  <p>It is often argued that &middot; Proponents claim that &middot; Critics contend that &middot;
+  Some maintain that &middot; Advocates assert that &middot; Opponents argue that &middot; It is
+  widely held that &middot; A common view is that</p>
+
+  <h3>C. Agreeing / conceding (great for balance)</h3>
+  <p>Admittedly &middot; It is true that &middot; Granted &middot; While it is true that &middot;
+  There is some merit in &middot; To a certain extent &middot; Up to a point &middot; It can be
+  conceded that</p>
+
+  <h3>D. Disagreeing / refuting</h3>
+  <p>However, this argument is flawed &middot; Nevertheless &middot; This overlooks &middot; This
+  fails to consider &middot; Such a view is unconvincing &middot; This reasoning does not hold
+  &middot; On closer inspection &middot; This is questionable because</p>
+
+  <h3>E. Adding / sequencing</h3>
+  <p>Furthermore &middot; Moreover &middot; In addition &middot; What is more &middot; Additionally
+  &middot; Firstly / Secondly / Finally &middot; A further point is &middot; Not only ... but also
+  &middot; Equally important</p>
+
+  <h3>F. Cause &amp; effect</h3>
+  <p>As a result &middot; Consequently &middot; Therefore &middot; Thus &middot; This leads to
+  &middot; This gives rise to &middot; owing to &middot; due to &middot; stems from &middot;
+  results in &middot; brings about &middot; is attributable to</p>
+
+  <h3>G. Contrast</h3>
+  <p>However &middot; Nevertheless &middot; Nonetheless &middot; On the other hand &middot; By
+  contrast &middot; Conversely &middot; whereas &middot; while &middot; despite &middot; in spite
+  of</p>
+
+  <h3>H. Examples</h3>
+  <p>For instance &middot; For example &middot; To illustrate &middot; A case in point is &middot;
+  such as &middot; namely &middot; This is exemplified by &middot; As can be seen in</p>
+
+  <h3>I. Hedging (caution &mdash; protects you from over-claiming)</h3>
+  <p>tends to &middot; is likely to &middot; may &middot; might &middot; could &middot; arguably
+  &middot; in many cases &middot; to some extent &middot; generally &middot; in most instances</p>
+
+  <h3>J. Emphasis</h3>
+  <p>indeed &middot; clearly &middot; undoubtedly &middot; particularly &middot; especially
+  &middot; notably &middot; significantly &middot; crucially &middot; above all</p>
+
+  <h3>K. Concluding</h3>
+  <p>In conclusion &middot; To conclude &middot; In summary &middot; To sum up &middot; On balance
+  &middot; Taking everything into account &middot; Ultimately &middot; All things considered</p>
+
+  <h3>L. High-value academic verbs</h3>
+  <p>facilitate &middot; foster &middot; undermine &middot; exacerbate &middot; mitigate &middot;
+  alleviate &middot; hinder &middot; enhance &middot; promote &middot; generate &middot; address
+  &middot; tackle &middot; implement &middot; prioritise &middot; allocate &middot; curb</p>
+
+  <h3>M. High-value academic nouns</h3>
+  <p>implications &middot; consequences &middot; phenomenon &middot; tendency &middot; prevalence
+  &middot; disparity &middot; incentive &middot; deterrent &middot; infrastructure &middot;
+  initiative &middot; perspective &middot; framework &middot; dimension &middot; aspect &middot;
+  drawback</p>
+
+  <h3>N. High-value adjectives</h3>
+  <p>detrimental &middot; beneficial &middot; sustainable &middot; viable &middot; substantial
+  &middot; significant &middot; profound &middot; widespread &middot; inevitable &middot;
+  controversial &middot; compelling &middot; counterproductive &middot; crucial</p>
+
+  <h3>O. Band 6 &rarr; Band 7 upgrades</h3>
+  <table>
+    <tr><th>Band 6</th><th>Band 7</th></tr>
+    <tr><td>big problem</td><td>a pressing / significant issue</td></tr>
+    <tr><td>a lot of people</td><td>a substantial proportion of the population</td></tr>
+    <tr><td>good for the economy</td><td>economically beneficial / boosts economic growth</td></tr>
+    <tr><td>bad effects</td><td>detrimental consequences / adverse effects</td></tr>
+    <tr><td>help</td><td>facilitate / foster / promote</td></tr>
+    <tr><td>make worse</td><td>exacerbate / aggravate</td></tr>
+    <tr><td>solve</td><td>address / tackle / alleviate</td></tr>
+    <tr><td>nowadays</td><td>in contemporary society / in recent decades</td></tr>
+  </table>
+
+  <h3>P. Topic: Technology</h3>
+  <p>automation &middot; digital literacy &middot; surveillance &middot; data privacy &middot;
+  innovation &middot; screen time &middot; artificial intelligence &middot; connectivity &middot;
+  obsolescence &middot; digital divide</p>
+
+  <h3>Q. Topic: Environment</h3>
+  <p>carbon emissions &middot; renewable energy &middot; conservation &middot; biodiversity
+  &middot; deforestation &middot; pollution &middot; ecological footprint &middot; sustainability
+  &middot; fossil fuels &middot; climate change</p>
+
+  <h3>R. Topic: Education</h3>
+  <p>curriculum &middot; rote learning &middot; critical thinking &middot; vocational training
+  &middot; tuition fees &middot; lifelong learning &middot; academic attainment &middot; pedagogy
+  &middot; literacy &middot; holistic development</p>
+
+  <h3>S. Topic: Health</h3>
+  <p>sedentary lifestyle &middot; preventive care &middot; obesity &middot; public health &middot;
+  life expectancy &middot; mental wellbeing &middot; healthcare system &middot; chronic illness
+  &middot; nutrition &middot; longevity</p>
+
+  <h3>T. Topic: Crime &amp; Society</h3>
+  <p>rehabilitation &middot; deterrent &middot; recidivism &middot; social cohesion &middot;
+  inequality &middot; marginalised groups &middot; welfare &middot; law enforcement &middot;
+  civic responsibility &middot; antisocial behaviour</p>
+
+  <h3>U. Topic: Work, Economy &amp; Globalisation</h3>
+  <p>job security &middot; remote working &middot; productivity &middot; work-life balance &middot;
+  unemployment &middot; entrepreneurship &middot; disposable income &middot; gig economy &middot;
+  cultural identity &middot; consumerism &middot; urbanisation &middot; interconnectedness</p>
+
+  <div class="callout l1"><b>Turkish L1 alert &mdash; collocation:</b> learn these as <b>chunks</b>,
+  not single words. "make a decision" (not "give a decision"), "do research" (not "make research"),
+  "pay attention to", "have an impact on". Word-for-word translation from Turkish breaks the
+  collocation and costs Lexical Resource marks.</div>
+  <div class="callout warn"><b>Use, don't decorate.</b> Three precise words used correctly beat ten
+  "impressive" words used wrongly. Wrong use of an advanced word lowers your score more than a
+  simple correct word.</div>
+</section>
+
+<!-- 7 BE CAREFUL -->
+<section id="careful">
+  <div class="secttl"><span class="num">7</span><h2>Where students must be careful</h2></div>
+  <table>
+    <tr><th>Trap</th><th>Why it costs marks</th><th>The fix</th></tr>
+    <tr><td><b>Not answering the exact question</b></td><td>Caps Task Response at ~5-6 however good your English.</td><td>Underline the final instruction; check every paragraph answers it.</td></tr>
+    <tr><td><b>Position drifts / unclear</b></td><td>TR needs a clear stance "throughout".</td><td>State it in intro, keep it in bodies, restate in conclusion.</td></tr>
+    <tr><td><b>"Discuss both views" with no opinion</b></td><td>Misses a required part of the task.</td><td>Give your opinion in intro AND conclusion.</td></tr>
+    <tr><td><b>Listing ideas, not developing</b></td><td>Band 6 ceiling: ideas mentioned, not extended.</td><td>2 ideas with full T-E-E-L beat 4 thin ones.</td></tr>
+    <tr><td><b>Memorised template phrases</b></td><td>Examiners discount obvious filler; can lower CC/LR.</td><td>Adapt frames to the topic in your own words.</td></tr>
+    <tr><td><b>Over/under length</b></td><td>Under 250 = penalty; 350+ wastes time, adds errors.</td><td>Aim 280-320 words.</td></tr>
+    <tr><td><b>One giant paragraph / no paragraphs</b></td><td>Wrecks Coherence &amp; Cohesion.</td><td>4 clear paragraphs, one idea each.</td></tr>
+    <tr><td><b>Extreme claims</b> ("X always causes Y")</td><td>Indefensible; sounds unacademic.</td><td>Hedge: "tends to", "is likely to", "in many cases".</td></tr>
+    <tr><td><b>Fake precise statistics</b> ("90% of people...")</td><td>Invented data is obvious and risky.</td><td>Use "a significant proportion", "many", real general knowledge.</td></tr>
+    <tr><td><b>Informal tone</b> (contractions, slang, "you")</td><td>Register mismatch lowers TR/LR.</td><td>Formal, impersonal: "people / individuals / society".</td></tr>
+    <tr><td><b>Linker overuse</b> (a connector every sentence)</td><td>"Mechanical" cohesion caps CC at 6.</td><td>Use linkers where logic needs them, not everywhere.</td></tr>
+  </table>
+</section>
+
+<!-- 8 TURKISH L1 -->
+<section id="l1">
+  <div class="secttl"><span class="num">8</span><h2>Turkish L1 danger zone</h2></div>
+  <p>These are predictable patterns for Turkish speakers &mdash; not personal weaknesses. Knowing
+  them by name lets you self-edit in your final 3 minutes.</p>
+  <table>
+    <tr><th>Pattern</th><th>Typical error</th><th>Correct</th></tr>
+    <tr><td><b>Missing articles</b> (Turkish has none)</td><td>"Government should build hospitals."</td><td>"<b>The</b> government should build hospitals."</td></tr>
+    <tr><td><b>Present-simple overuse</b> (avoiding perfect)</td><td>"Technology changed a lot since 2000." (wrong tense)</td><td>"Technology <b>has changed</b> a lot since 2000."</td></tr>
+    <tr><td><b>Connector calques</b></td><td>"In addition to this situation, ..."</td><td>"<b>Furthermore,</b> ..." / "<b>Moreover,</b> ..."</td></tr>
+    <tr><td><b>Passive avoidance</b></td><td>"They must take measures."</td><td>"Measures <b>must be taken</b>."</td></tr>
+    <tr><td><b>Run-on / comma splice</b> (Turkish allows long chains)</td><td>"Cities are crowded, people cannot find houses, this is a problem."</td><td>"Because cities are crowded, many people cannot find housing, which creates serious problems."</td></tr>
+    <tr><td><b>Wrong preposition</b> (postposition mapping)</td><td>"discuss about", "affect to"</td><td>"discuss [no preposition]", "affect [no preposition]"</td></tr>
+    <tr><td><b>Subject dropping</b></td><td>"Is important for society."</td><td>"<b>It</b> is important for society."</td></tr>
+  </table>
+  <div class="callout l1"><b>Your 3-minute check (in this order):</b> ① articles before nouns
+  ② tense consistency ③ one connector per idea, not per sentence ④ subjects present in every
+  clause. Fixing these four lifts GRA toward 7.</div>
+</section>
+
+<!-- 9 MODEL -->
+<section id="model">
+  <div class="secttl"><span class="num">9</span><h2>Annotated Band 7 model essay</h2></div>
+  <p>Question type: <b>Discussion</b>. Read once for meaning, then again noticing the
+  <mark class="ov">position</mark>, <mark class="tg">structure/linkers</mark>, and
+  <mark class="lx">lexical range</mark>.</p>
+  <div class="qbox">"Some people believe that children learn best through play, while others believe
+  that formal instruction is more effective. Discuss both views and give your own opinion."</div>
+  <div class="modelbox">
+    <p>It is often argued that young children acquire skills most effectively through unstructured
+    play, although others maintain that formal teaching produces better results.
+    <mark class="ov">While both approaches have value, this essay will argue that a combination,
+    weighted towards play in the early years, is the most effective.</mark></p>
+    <p><mark class="tg">On the one hand,</mark> supporters of play-based learning claim that it
+    fosters creativity and social skills. When children invent games and negotiate rules, they
+    develop problem-solving abilities and learn to cooperate in ways that a rigid lesson cannot
+    easily <mark class="lx">replicate</mark>. <mark class="tg">For instance,</mark> a child building
+    with blocks is informally learning about balance and planning while remaining fully engaged.
+    <mark class="tg">Consequently,</mark> play can <mark class="lx">facilitate</mark> deep learning
+    without the pressure that often discourages young learners.</p>
+    <p><mark class="tg">On the other hand,</mark> advocates of formal instruction argue that
+    structure is essential for mastering core skills such as literacy and numeracy. These subjects
+    follow a clear sequence, and a trained teacher can identify gaps and correct them
+    systematically. <mark class="tg">Without</mark> such guidance, some children may simply avoid
+    difficult areas. <mark class="tg">However,</mark> excessive formality at a very young age can
+    <mark class="lx">undermine</mark> motivation, which suggests that instruction alone is
+    insufficient.</p>
+    <p><mark class="tg">In conclusion,</mark> although formal teaching is necessary for certain
+    academic skills, <mark class="ov">I believe that play should dominate the early years</mark>
+    because it builds the curiosity and confidence on which all later learning depends. A balanced
+    approach therefore offers the greatest benefit.</p>
+    <p class="anno">~265 words &middot; clear opinion in intro AND conclusion &middot; both views
+    developed with T-E-E-L &middot; varied linkers, not over-used &middot; mix of simple and
+    complex sentences.</p>
+  </div>
+  <button class="reveal" onclick="tog('exam')">Show examiner-style band notes</button>
+  <div id="exam" class="hidden"><div class="answerbox">
+    <ul>
+      <li><b>Task Response 7:</b> both views covered, clear personal opinion stated and sustained,
+      ideas developed. <i>To 7.5:</i> extend the conclusion's reasoning slightly.</li>
+      <li><b>Coherence &amp; Cohesion 7:</b> logical 4-paragraph shape; varied linkers
+      ("consequently, however, without"). <i>To 7.5:</i> add a referencing device to avoid repeating
+      "children".</li>
+      <li><b>Lexical Resource 7:</b> "foster, facilitate, undermine, replicate" used accurately.
+      <i>To 7.5:</i> one or two more precise collocations.</li>
+      <li><b>GRA 7:</b> frequent error-free sentences; complex structures controlled. <i>To 7.5:</i>
+      add one more advanced structure (e.g. a conditional).</li>
+    </ul>
+  </div></div>
+</section>
+
+<!-- 10 CHECKLIST -->
+<section id="checklist">
+  <div class="secttl"><span class="num">10</span><h2>Band 7 self-check &amp; practice plan</h2></div>
+  <h3>After every practice essay, tick honestly:</h3>
+  <ul class="chk">
+    <li><input type="checkbox"> I answered the <b>exact question</b> (checked the final instruction).</li>
+    <li><input type="checkbox"> My <b>position is clear</b> in the intro, bodies, and conclusion.</li>
+    <li><input type="checkbox"> Each body paragraph has <b>T-E-E-L</b> (topic, explain, example, link).</li>
+    <li><input type="checkbox"> I developed <b>2 ideas fully</b> rather than listing many.</li>
+    <li><input type="checkbox"> I used <b>varied linkers</b> &mdash; not one in every sentence.</li>
+    <li><input type="checkbox"> I used <b>topic vocabulary &amp; collocations</b> correctly.</li>
+    <li><input type="checkbox"> I <b>hedged</b> instead of making extreme claims.</li>
+    <li><input type="checkbox"> I checked <b>articles, tense, subjects</b> (Turkish L1 danger zone).</li>
+    <li><input type="checkbox"> I wrote <b>280-320 words</b> in 4 paragraphs within 40 minutes.</li>
+    <li><input type="checkbox"> My tone is <b>formal</b> (no contractions, slang, or "you").</li>
+  </ul>
+  <div class="callout good"><b>Scoring:</b> 9-10 ticks &rarr; on track for Band 7. 6-8 &rarr; solid
+  Band 6; close the unticked gaps. 5 or fewer &rarr; choose your <b>two</b> weakest boxes and redo
+  only those next time &mdash; don't fix everything at once.</div>
+
+  <h3>Realistic practice plan (sustainable)</h3>
+  <div class="callout tip">
+    <ul>
+      <li><b>Weeks 1-2:</b> study these notes (one section/day). No timed essays yet &mdash; build
+      the foundation.</li>
+      <li><b>Weeks 3-6:</b> one essay every 2-3 days. Alternate question types (interleaving).
+      Self-check each one with the list above.</li>
+      <li><b>Every essay:</b> 5 min plan (STEEP + pick 2 ideas) &rarr; 32 min write &rarr; 3 min
+      L1 check.</li>
+      <li><b>Weekly:</b> re-test 10 vocabulary items from memory; rewrite ONE old paragraph to fix
+      its weakest box.</li>
+    </ul>
+    <b>Honest note:</b> moving from Band 6 to a stable Band 7 in Writing typically takes months of
+    this kind of regular, feedback-driven practice, not a few essays. Steady wins. Keep going.
+  </div>
+  <p class="anno">Pair these notes with <b>Collins Writing for IELTS</b> (Task 2 frameworks) and
+  attempt real prompts from <b>Cambridge IELTS 15-20, Academic</b> for authentic exposure.</p>
+</section>
+
+<footer>
+  &copy; LBEnglishCo &middot; Denizli &mdash; IELTS Academic coaching. Grounded in the official
+  Cambridge Band descriptors. Band 7 is reachable with steady, well-paced practice &mdash; keep going.
+</footer>
+
+</div>
+<script>
+  function tog(id){document.getElementById(id).classList.toggle('hidden');}
+</script>
+</body>
+</html>
